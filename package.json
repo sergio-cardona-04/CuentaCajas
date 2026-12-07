@@ -1,0 +1,1 @@
+{"name":"cuentacajas","private":true,"scripts":{"start":"node server.mjs"},"engines":{"node":">=22"}}
